@@ -1,1 +1,1 @@
-Welcome to the boomerang wiki!
+Welcome to the Boomerang Wiki!
