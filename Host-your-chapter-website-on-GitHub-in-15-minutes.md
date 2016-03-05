@@ -1,3 +1,7 @@
+Prerequisites
+
+1. Node.js needs to be installed - [Download](https://nodejs.org/en/download/stable)
+
 Instructions
 
 1. Fork the [project](https://github.com/gdg-x/boomerang)
@@ -5,6 +9,8 @@ Instructions
 1. Change to the `gh-pages` branch - [Instructions](https://help.github.com/articles/creating-project-pages-manually/#create-a-gh-pages-branch)
 1. Edit `boomerang/app/services/configService.js` with an IDE or text editor
 1. Customize the fields based on the [README](https://github.com/gdg-x/boomerang#configuration)
+1. From the boomerang directory on the CLI do `npm install`
+1. `npm runScript buildProd`
 1. `git commit -a -m "Enable site"`
 1. `git push origin gh-pages`
 1. Visit `http://<username>.github.io/boomerang/`
