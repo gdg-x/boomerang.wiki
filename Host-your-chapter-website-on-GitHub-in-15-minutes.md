@@ -1,0 +1,16 @@
+Instructions
+
+1. Fork the [project](https://github.com/gdg-x/boomerang)
+1. Clone the project locally using the address of your fork - [Instructions](https://help.github.com/articles/creating-project-pages-manually/#make-a-fresh-clone)
+1. Change to the `gh-pages` branch - [Instructions](https://help.github.com/articles/creating-project-pages-manually/#create-a-gh-pages-branch)
+1. Edit `boomerang/app/services/configService.js` with an IDE or text editor
+1. Customize the fields based on the [README](https://github.com/gdg-x/boomerang#configuration)
+1. `git commit -a -m "Enable site"`
+1. `git push origin gh-pages`
+1. Visit `http://<username>.github.io/boomerang/`
+1. Rejoice!
+
+Additional Configuration
+
+1. Setup a custom domain to point to your new site
+  - TBA
