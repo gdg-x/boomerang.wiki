@@ -17,6 +17,13 @@ Instructions
 1. Visit `http://<username>.github.io/boomerang/`
 1. Rejoice!
 
+Updating your site to the latest Boomerang
+
+1. `git remote add upstream git@github.com:gdg-x/boomerang.git`
+1. `git fetch upstream`
+1. `git merge upstream/gh-pages gh-pages`
+1. `git push origin/gh-pages`
+
 Additional Configuration
 
 1. Setup a custom domain to point to your new site
