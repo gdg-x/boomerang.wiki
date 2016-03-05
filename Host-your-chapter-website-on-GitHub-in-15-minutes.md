@@ -8,7 +8,7 @@ Instructions
 1. Clone the project locally using the address of your fork - [Instructions](https://help.github.com/articles/creating-project-pages-manually/#make-a-fresh-clone)
 1. Change to the `gh-pages` branch - [Instructions](https://help.github.com/articles/creating-project-pages-manually/#create-a-gh-pages-branch)
 1. Edit `boomerang/app/services/configService.js` with an IDE or text editor
-1. Customize the fields based on the [README](https://github.com/gdg-x/boomerang#configuration)
+1. Customize the fields - [Instructions](https://github.com/gdg-x/boomerang#configuration)
 1. From the boomerang directory on the CLI do `npm install`
 1. `npm runScript buildProd`
 1. `git commit -a -m "Enable site"`
