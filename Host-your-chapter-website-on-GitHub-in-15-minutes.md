@@ -11,7 +11,7 @@ Instructions
 1. Edit `app/services/configService.js` with an IDE or text editor
 1. Customize the fields - [Instructions](https://github.com/gdg-x/boomerang#configuration)
 1. From the boomerang directory on the CLI do `npm install`
-1. Build the scripts - `npm runScript buildProd`
+1. Build the scripts - `npm run build:prod`
 1. Commit your changes - `git commit -a -m "Enable site"`
 1. Push your changes to GitHub - `git push origin gh-pages`
 1. Visit `http://<username>.github.io/boomerang/`
